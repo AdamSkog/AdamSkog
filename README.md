@@ -1,17 +1,4 @@
-# Hi there, I'm Adam Skoglund 👋
-
-**Data Science Enthusiast | Informatics Student at the University of Washington**
-
-Welcome to my GitHub! I'm a passionate data science student at the University of Washington with a focus on Data Science and a minor in Statistics. My journey in tech has allowed me to develop a strong foundation in data analysis, machine learning, and software development.
-
-- 🎓 **Education:** Pursuing a BS in Informatics (Data Science) with a minor in Statistics at the University of Washington, Seattle.
-- 🌟 **GPA:** 3.95
-- 🧰 **Technical Skills:** 
-  - **Languages:** Python, SQL, R, JavaScript, Java
-  - **Technologies:** pandas, Scikit-learn, XGBoost, PyTorch, TensorFlow, Matplotlib, Streamlit, AWS, Azure, Docker
-  - **Tools:** Git, Linux, Jupyter, Tableau, Snowflake, MLFlow, DVC
-
-# 🚀 Projects
+# 🚀 Some Projects
 
 ## 🤖 Machine Learning
 ### [ScolioVision](https://github.com/AdamSkog/Scoliosis-Xray-Classification)
